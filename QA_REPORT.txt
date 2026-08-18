@@ -1,0 +1,12 @@
+Amirhossein Sarban package — style-corrected version
+- Standalone UI copied from the attached established campaign-page style (controls/buttons/cards/pagination).
+- Master root index based on the attached established central-index style.
+- Master campaign page includes the established fixed red return button to ../../index.html.
+- 1000 texts: 400 Direct / 300 Reply / 300 Quote.
+- Replies: 60% source list A (180), 40% source list B (120).
+- Quotes: source list A only.
+- Quote intents append exactly two line breaks before the full source URL.
+- 16 campaign posters total: one Persian poster as hero cover + 15 additional posters in gallery.
+- 2 real/source images.
+- Persian name hashtag added to additional texts when character room allowed.
+- Obvious truncated sentence endings from the draft were repaired.
